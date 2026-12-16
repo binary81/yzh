@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- แก้ชื่อหัวแท็บเบราว์เซอร์ -->
+  <title>Yuzu &amp; Brew House | เครื่องดื่มและขนมโฮมเมด</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- แก้ชื่อแบรนด์และเมนูนำทางด้านบน -->
+  <header>
+    <div class="nav-container">
+      <a href="#top" class="brand">
+        <span>Yuzu &amp; Brew</span>
+        <span class="brand-badge">Beverage</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#order-hub">สั่งซื้อ / เดลิเวอรี</a></li>
+        <li><a href="#menu">เมนูแนะนำ</a></li>
+        <li><a href="#branches">สาขา &amp; แผนที่</a></li>
+        <li><a href="#social">ติดตามเรา</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- แก้รูปภาพสไลด์ ข้อความ และปุ่มใน Picture Slide -->
+  <div class="slider" id="top">
+    <div class="slides" id="slides">
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1600&q=80');">
+        <div class="slide-content">
+          <h1>สดชื่นหอมยูซุแท้ เติมพลังได้ทุกวัน</h1>
+          <p>เครื่องดื่มส้มยูซุ กาแฟคั่วสด และขนมโฮมเมด พร้อมสั่งเดลิเวอรีหรือรับที่สาขา</p>
+          <div class="slide-actions">
+            <a href="#order-hub" class="btn btn-primary">สั่งเดลิเวอรีเลย</a>
+            <a href="#menu" class="btn btn-outline-light">ดูเมนูแนะนำ</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1600&q=80');">
+        <div class="slide-content">
+          <h1>กาแฟและเครื่องดื่มแก้วโปรด ส่งตรงถึงมือ</h1>
+          <p>คัดวัตถุดิบคุณภาพ หวานน้อยเลือกได้ สั่งง่ายผ่าน LINE และแอปเดลิเวอรี</p>
+          <div class="slide-actions">
+            <a href="#branches" class="btn btn-primary">เช็กเวลาเปิด-ปิดสาขา</a>
+            <a href="https://line.me" target="_blank" rel="noopener" class="btn btn-outline-light">แอด LINE Member</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=1600&q=80');">
+        <div class="slide-content">
+          <h1>มัทฉะและขนมโฮมเมด สูตรเฉพาะของร้าน</h1>
+          <p>จับคู่เครื่องดื่มแก้วโปรดกับเบเกอรีโฮมเมด สำหรับทานเล่นหรือสั่งล่วงหน้า</p>
+          <div class="slide-actions">
+            <a href="#menu" class="btn btn-primary">สำรวจเมนู</a>
+            <a href="#social" class="btn btn-outline-light">ช่องทางโซเชียล</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="slider-btn prev" id="prevBtn" aria-label="สไลด์ก่อนหน้า">❮</button>
+    <button class="slider-btn next" id="nextBtn" aria-label="สไลด์ถัดไป">❯</button>
+    <div class="dots" id="dots"></div>
+  </div>
+
+  <main class="container">
+    <!-- แก้ลิงก์ LINE Member และปุ่มเดลิเวอรี (LINEMAN / GrabFood / ShopeeFood) -->
+    <section id="order-hub" class="hub-card">
+      <div class="member-banner">
+        <div>
+          <strong>LINE Official Member</strong>
+          <span>สะสมแต้ม รับสิทธิพิเศษ และอัปเดตเมนูใหม่ก่อนใคร</span>
+        </div>
+        <a href="https://line.me" target="_blank" rel="noopener" class="btn btn-primary">เปิด LINE Official</a>
+      </div>
+
+      <div class="hub-label">Delivery Channels</div>
+      <div class="link-stack">
+        <a href="https://lineman.line.me" target="_blank" rel="noopener" class="delivery-btn delivery-lineman">
+          <span>LINEMAN</span>
+          <span>สั่งเลย →</span>
+        </a>
+        <a href="https://food.grab.com" target="_blank" rel="noopener" class="delivery-btn delivery-grab">
+          <span>GrabFood</span>
+          <span>สั่งเลย →</span>
+        </a>
+        <a href="https://shopee.co.th" target="_blank" rel="noopener" class="delivery-btn delivery-shopee">
+          <span>ShopeeFood</span>
+          <span>สั่งเลย →</span>
+        </a>
+      </div>
+
+      <div class="hub-label">Menu &amp; Catalog</div>
+      <div class="catalog-links">
+        <a href="#menu" class="btn btn-soft">เมนูเครื่องดื่ม &amp; ขนม</a>
+        <a href="#branches" class="btn btn-soft">สาขาใกล้ฉัน &amp; โทรสั่ง</a>
+      </div>
+    </section>
+
+    <!-- แก้การ์ดเมนูแนะนำ รูปภาพ ชื่อเมนู ราคา และลิงก์สั่งซื้อ -->
+    <section id="menu" style="margin-top: 48px;">
+      <div class="section-head">
+        <h2>เมนูแนะนำ</h2>
+        <p>เลือกเมนูที่ชอบแล้วกดลิงก์สั่งซื้อได้ทันที</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80" alt="Yuzu Honey Soda" />
+          <div class="menu-body">
+            <div>
+              <h3 class="menu-title">Yuzu Honey Soda</h3>
+              <p class="menu-desc">ส้มยูซุหอมสดชื่น ผสานน้ำผึ้งและโซดาเย็นฉ่ำ</p>
+            </div>
+            <div class="menu-footer">
+              <span class="price">฿85</span>
+              <a href="https://line.me" target="_blank" rel="noopener" class="btn btn-primary btn-sm">สั่งผ่าน LINE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80" alt="Iced Caramel Latte" />
+          <div class="menu-body">
+            <div>
+              <h3 class="menu-title">Iced Caramel Latte</h3>
+              <p class="menu-desc">กาแฟคั่วสดหอมละมุน จับคู่ความหวานกลมกล่อมของคาราเมล</p>
+            </div>
+            <div class="menu-footer">
+              <span class="price">฿95</span>
+              <a href="https://line.me" target="_blank" rel="noopener" class="btn btn-primary btn-sm">สั่งผ่าน LINE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=80" alt="Uji Matcha Latte" />
+          <div class="menu-body">
+            <div>
+              <h3 class="menu-title">Uji Matcha Latte</h3>
+              <p class="menu-desc">ชาเขียวมัทฉะรสละมุน เข้ากับนมสดเย็นกำลังดี</p>
+            </div>
+            <div class="menu-footer">
+              <span class="price">฿105</span>
+              <a href="https://line.me" target="_blank" rel="noopener" class="btn btn-primary btn-sm">สั่งผ่าน LINE</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- แก้รายชื่อสาขา เวลาเปิด-ปิด เบอร์โทร (tel:) และลิงก์ Google Maps -->
+    <section id="branches" style="margin-top: 48px;">
+      <div class="section-head">
+        <h2>สาขาและช่องทางติดต่อ</h2>
+        <p>ตรวจสอบเวลาเปิด-ปิด โทรสอบถาม หรือเปิดแผนที่นำทางได้ทันที</p>
+      </div>
+
+      <div class="branch-list">
+        <div class="branch-item">
+          <div class="branch-info">
+            <h3>สาขาหลัก (หน้าร้าน / คาเฟ่)</h3>
+            <div class="branch-meta">เปิดทุกวัน 09:00 – 18:00 น. · โทร 061-000-0000</div>
+          </div>
+          <div class="branch-actions">
+            <a href="tel:0610000000" class="btn btn-soft btn-sm">โทรสาขา</a>
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-dark btn-sm">Google Maps</a>
+          </div>
+        </div>
+
+        <div class="branch-item">
+          <div class="branch-info">
+            <h3>สาขาห้างสรรพสินค้า โซนชั้น G</h3>
+            <div class="branch-meta">เปิดทุกวัน 10:00 – 22:00 น. · โทร 093-000-0000</div>
+          </div>
+          <div class="branch-actions">
+            <a href="tel:0930000000" class="btn btn-soft btn-sm">โทรสาขา</a>
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-dark btn-sm">Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- แก้ลิงก์โซเชียลมีเดีย -->
+    <section id="social" class="social-box">
+      <h2>ช่องทางติดตามข่าวสาร</h2>
+      <p class="menu-desc">อัปเดตเมนูตามฤดูกาล โปรโมชัน และกิจกรรมของร้าน</p>
+      <div class="social-links">
+        <a href="https://facebook.com" target="_blank" rel="noopener" class="btn btn-soft btn-sm">Facebook</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-soft btn-sm">Instagram</a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener" class="btn btn-soft btn-sm">TikTok</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- แก้ข้อความท้ายเว็บ -->
+  <footer>
+    <p>© 2026 Yuzu &amp; Brew House · All rights reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
